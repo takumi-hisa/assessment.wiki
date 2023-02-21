@@ -14,3 +14,7 @@
 - 玉ねぎ
 
 [N予備校](http://nnn.ed.nico)
+
+## 診断結果
+
+[こちら](Results)
